@@ -2,7 +2,7 @@
 
 Dispatch Layer is a view-only plant data display for utility and renewable operations.
 
-It is built as the reference application for [`risklab-ui`](https://github.com/rpwalsh/risklab-ui) and [`risklab-charts`](https://github.com/rpwalsh/risklab-charts) — a visual system for rendering high-density operational data: SCADA telemetry, source status, forecast bands, residual fields, signal patterns, temporal replay, and source records.
+It is built as the reference application for [`risklab-ui`](https://github.com/devgrrl/risklab-ui) and [`risklab-charts`](https://github.com/devgrrl/risklab-charts) — a visual system for rendering high-density operational data: SCADA telemetry, source status, forecast bands, residual fields, signal patterns, temporal replay, and source records.
 
 Forecasting is one supported data surface. The product center is visualization: making complex plant and grid data visible, replayable, and inspectable without generating operator instructions, automated language output, or tasking lists.
 
@@ -14,8 +14,8 @@ Dispatch Layer applies the RiskLab visual stack to utility and plant data:
 
 | Layer | Role |
 |---|---|
-| [`risklab-ui`](https://github.com/rpwalsh/risklab-ui) | Application shell, panels, metric rails, source tables, field grids, status surfaces, playback controls, workbench layout |
-| [`risklab-charts`](https://github.com/rpwalsh/risklab-charts) | Time-series charts, forecast bands, heatmaps, residual fields, spectral plots, coherence views, coverage bars, replay and signal charts |
+| [`risklab-ui`](https://github.com/devgrrl/risklab-ui) | Application shell, panels, metric rails, source tables, field grids, status surfaces, playback controls, workbench layout |
+| [`risklab-charts`](https://github.com/devgrrl/risklab-charts) | Time-series charts, forecast bands, heatmaps, residual fields, spectral plots, coherence views, coverage bars, replay and signal charts |
 | Dispatch Layer | Utility/plant domain implementation: SCADA telemetry, source connectors, back-test, signal patterns, audit records |
 
 So the stack story is:
