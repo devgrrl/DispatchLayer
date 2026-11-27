@@ -9,7 +9,7 @@ Three ways to run GridForge: Docker Compose (recommended), local Python + Node, 
 **Prerequisites:** Docker 24+, Docker Compose v2
 
 ```bash
-git clone https://github.com/rpwalsh/gridforge.git
+git clone https://github.com/devgrrl/DispatchLayer.git
 cd gridforge
 cp .env.example .env          # edit to add optional API keys (NREL, EIA, ENTSO-E)
 docker compose up --build
