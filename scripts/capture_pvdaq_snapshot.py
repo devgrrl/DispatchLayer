@@ -1,4 +1,4 @@
-﻿# Proprietary (c) Ryan P. Walsh / Walsh Tech Group
+﻿# Proprietary (c) Sarah M Walsh / Walsh Tech Group
 # All rights reserved. Professional preview only.
 
 """Capture a PVDAQ CSV export and convert it into a DispatchLayer source snapshot.

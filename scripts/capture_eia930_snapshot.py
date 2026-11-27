@@ -1,4 +1,4 @@
-﻿# Proprietary (c) Ryan P. Walsh / Walsh Tech Group
+﻿# Proprietary (c) Sarah M Walsh / Walsh Tech Group
 # All rights reserved. Professional preview only.
 
 """Capture multi-year EIA-930 data into a DispatchLayer source snapshot.

@@ -1,4 +1,4 @@
-﻿# Proprietary (c) Ryan P. Walsh / Walsh Tech Group
+﻿# Proprietary (c) Sarah M Walsh / Walsh Tech Group
 # All rights reserved. Professional preview only.
 
 """Contract test for NOAA NWS adapter using local fixture."""
