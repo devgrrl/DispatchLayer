@@ -1,5 +1,5 @@
 /*
- * Proprietary (c) Ryan Walsh / Walsh Tech Group
+ * Proprietary (c) Sarah M Walsh / Walsh Tech Group
  * All rights reserved. Professional preview only.
  */
 
